@@ -210,3 +210,17 @@ Test cases covered:
 ## AI Development Experience / Code0
 
 <!-- TODO: Write your own reflection about your AI development experience and Code0 usage here. -->
+
+## Screenshots
+
+### Home page
+![Home page](screenshots/home.png)
+
+### Bug list
+![Bug list](screenshots/bug-list.png)
+
+### Validation error
+![Validation error](screenshots/validation-error.png)
+
+### Filters
+![Filters](screenshots/filter.png)
